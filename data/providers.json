@@ -1,46 +1,49 @@
 {
-  "version": "1.10.0.20261118",
-  "updated": "2026-11-18T14:54:15.696579+00:00",
+  "version": "1.11.0.20261208",
+  "updated": "2026-12-08T08:51:59.407792+00:00",
   "sources": [
-    "opentyphoon.ai",
-    "mnfst/awesome-free-llm-apis",
-    "forge-priyo-com-2026-11",
-    "ling.tbox.cn",
-    "volcengine.com",
-    "arli.ai",
-    "hetzner.com",
-    "platform.sensenova.cn",
     "guihuashaoxiang/FreeLLM-API-KeyHub",
-    "freeinference.org",
-    "tashfeenahmed/freellmapi",
-    "openrouter-daily-2026-10-24",
-    "aistudio.baidu.com",
-    "freetheai.org",
-    "hughpython/free-llm-api-cn",
-    "dreamprompting.com",
-    "vercel.com",
-    "nousresearch.com",
-    "apillmfree-com-2026-11",
-    "api.airforce",
     "nejib1/Free-LLM",
+    "aistudio.baidu.com",
+    "hetzner.com",
+    "dreamprompting.com",
+    "mixlayer.ai",
+    "nousresearch.com",
+    "opentyphoon.ai",
+    "freetheai.org",
     "freellmapi-link-2026-11",
-    "gonka.ai",
-    "requesty.ai",
-    "aihorde.net",
-    "longcat.chat",
-    "kilo.ai",
-    "amd-radeon-cloud",
-    "open-free-llm-api/awesome-freellm-apis",
-    "nscale.com",
-    "aionlabs.ai",
-    "bazaarlink.ai",
-    "training.xfyun.cn",
-    "sea-lion.ai",
-    "dawn0731/cn-freellm",
-    "cheahjs/free-llm-api-resources",
+    "apillmfree-com-2026-11",
     "iteracompute.com",
+    "openrouter-api-2026-12",
+    "bazaarlink.ai",
+    "ling.tbox.cn",
+    "freellmapi-link-2026-12",
+    "cheahjs/free-llm-api-resources",
+    "hughpython/free-llm-api-cn",
+    "platform.sensenova.cn",
+    "nscale.com",
     "packet-ai-blog-2026-11",
-    "mixlayer.ai"
+    "training.xfyun.cn",
+    "aihorde.net",
+    "arli.ai",
+    "longcat.chat",
+    "awesome-free-llm-apis",
+    "dawn0731/cn-freellm",
+    "freeinference.org",
+    "open-free-llm-api/awesome-freellm-apis",
+    "mnfst/awesome-free-llm-apis",
+    "sea-lion.ai",
+    "gonka.ai",
+    "forge-priyo-com-2026-11",
+    "openrouter-daily-2026-10-24",
+    "kilo.ai",
+    "aionlabs.ai",
+    "tashfeenahmed/freellmapi",
+    "api.airforce",
+    "vercel.com",
+    "volcengine.com",
+    "amd-radeon-cloud",
+    "requesty.ai"
   ],
   "providers": [
     {
@@ -3626,6 +3629,662 @@
       "function_calling": false,
       "health_score": 50,
       "models_count": 1
+    },
+    {
+      "name": "Google Gemini",
+      "slug": "google-gemini",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemma-4-31b-it",
+        "gemma-4-26b-a4b-it"
+      ],
+      "free_models": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemma-4-31b-it",
+        "gemma-4-26b-a4b-it"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-23T14:02:30.095064+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 8
+    },
+    {
+      "name": "Z AI (Zhipu AI)",
+      "slug": "z-ai-zhipu-ai",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "glm-4.7-flash",
+        "glm-4.5-flash",
+        "glm-4.6v-flash"
+      ],
+      "free_models": [
+        "glm-4.7-flash",
+        "glm-4.5-flash",
+        "glm-4.6v-flash"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-23T14:02:30.095076+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "AxForge",
+      "slug": "axforge",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "qwen3.8-27b",
+        "qwen3.8-flash-next",
+        "glm-5.3-flash",
+        "mimo-v2.6-flash"
+      ],
+      "free_models": [
+        "qwen3.8-27b",
+        "qwen3.8-flash-next",
+        "glm-5.3-flash",
+        "mimo-v2.6-flash"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-23T14:02:30.095085+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 4
+    },
+    {
+      "name": "LLM7.io",
+      "slug": "llm7-io",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "gpt-oss:20b",
+        "mistral-Nemo-Instruct-2407",
+        "codestral-latest"
+      ],
+      "free_models": [
+        "gpt-oss:20b",
+        "mistral-Nemo-Instruct-2407",
+        "codestral-latest"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-23T14:02:30.095091+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "OVHcloud AI Endpoints",
+      "slug": "ovhcloud-ai-endpoints",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "Qwen3.5-397B-A17B",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "Meta-Llama-3_3-70B-Instruct",
+        "Qwen3.8-27B",
+        "Qwen3.6-27B",
+        "Qwen3.5-9B",
+        "Qwen2.5-VL-72B-Instruct",
+        "Mistral-Small-3.2-24B-Instruct-2506"
+      ],
+      "free_models": [
+        "Qwen3.5-397B-A17B",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "Meta-Llama-3_3-70B-Instruct",
+        "Qwen3.8-27B",
+        "Qwen3.6-27B",
+        "Qwen3.5-9B",
+        "Qwen2.5-VL-72B-Instruct",
+        "Mistral-Small-3.2-24B-Instruct-2506"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-23T14:02:30.095096+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 9
+    },
+    {
+      "name": "Runcrate",
+      "slug": "runcrate",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "deepseek-ai/DeepSeek-V4.1-Flash",
+        "zai-org/GLM-5.3-Flash",
+        "zai-org/GLM-5.3",
+        "Qwen/Qwen3.8-Flash",
+        "openai/gpt-oss-120b"
+      ],
+      "free_models": [
+        "deepseek-ai/DeepSeek-V4.1-Flash",
+        "zai-org/GLM-5.3-Flash",
+        "zai-org/GLM-5.3",
+        "Qwen/Qwen3.8-Flash",
+        "openai/gpt-oss-120b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-11-30T14:02:32.451684+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 5
+    },
+    {
+      "name": "Inpherio",
+      "slug": "inpherio",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "qwen3.5:2b",
+        "qwen3.5:0.8b",
+        "granite3.3:2b"
+      ],
+      "free_models": [
+        "qwen3.5:2b",
+        "qwen3.5:0.8b",
+        "granite3.3:2b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-12-07T14:02:27.219897+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "Alibaba Cloud Model Studio",
+      "slug": "alibaba-cloud-model-studio",
+      "tier": "trial_credit",
+      "website": "https://dashscope.aliyuncs.com",
+      "api_base": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "qwen-turbo",
+        "qwen-plus",
+        "qwen-max",
+        "qwen2.5-72b-instruct",
+        "qwen2.5-32b-instruct"
+      ],
+      "free_models": [
+        "qwen-turbo",
+        "qwen-plus",
+        "qwen-max"
+      ],
+      "features": [
+        "chat",
+        "tool_calling",
+        "vision"
+      ],
+      "region": "global",
+      "notes": "阿里云百炼平台。免费试用额度，OpenAI 兼容。需实名认证。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407684+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": true,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "Kilo Gateway",
+      "slug": "kilo-gateway",
+      "tier": "permanent_free",
+      "website": "https://kilo.ai",
+      "api_base": "https://api.kilo.ai/api/gateway",
+      "models_endpoint": "/models",
+      "requires_key": false,
+      "requires_card": false,
+      "rate_limit": {
+        "rpm": 200
+      },
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat",
+        "auto_routing",
+        "keyless"
+      ],
+      "region": "global",
+      "notes": "无需 API Key，匿名访问 200 RPM。自动路由到最佳可用模型。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407699+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Qiniu Cloud Conatus Free",
+      "slug": "qiniu-cloud-conatus-free",
+      "tier": "permanent_free",
+      "website": "https://qiniu.com",
+      "api_base": "https://api.qnaigc.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {
+        "tokens_per_day": 100000000
+      },
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat",
+        "auto_routing"
+      ],
+      "region": "china",
+      "notes": "七牛云 Conatus 免费层。1 亿 tokens/天。需实名认证。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407704+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "APIsFreeLLM",
+      "slug": "apisfreellm",
+      "tier": "permanent_free",
+      "website": "https://apisfreellm.com",
+      "api_base": "https://api.apisfreellm.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {
+        "tokens_per_day": 10000000
+      },
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat",
+        "auto_routing"
+      ],
+      "region": "global",
+      "notes": "1000 万 tokens/天免费额度。OpenAI 兼容聚合网关。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407708+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Kimi (Moonshot)",
+      "slug": "kimi-moonshot",
+      "tier": "trial_credit",
+      "website": "https://moonshot.cn",
+      "api_base": "https://api.moonshot.cn/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "kimi-k2-0905",
+        "kimi-k2-0711-preview",
+        "moonshot-v1-128k",
+        "moonshot-v1-32k",
+        "moonshot-v1-8k"
+      ],
+      "free_models": [
+        "kimi-k2-0905",
+        "moonshot-v1-8k",
+        "moonshot-v1-32k",
+        "moonshot-v1-128k"
+      ],
+      "features": [
+        "chat",
+        "tool_calling",
+        "vision",
+        "long_context"
+      ],
+      "region": "china",
+      "notes": "Moonshot AI 官方 API。Kimi K2 等模型。注册赠送免费额度。支持 128K 上下文。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407711+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": true,
+      "health_score": 50,
+      "models_count": 4
+    },
+    {
+      "name": "iFlytek Spark",
+      "slug": "iflytek-spark",
+      "tier": "trial_credit",
+      "website": "https://xinghuo.xfyun.cn",
+      "api_base": "https://spark-api-open.xf-yun.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "spark-4.0-ultra",
+        "spark-4.0-pro",
+        "spark-4.0-lite",
+        "spark-3.5-max",
+        "spark-3.5-pro"
+      ],
+      "free_models": [
+        "spark-4.0-lite",
+        "spark-3.5-pro",
+        "spark-3.5-max"
+      ],
+      "features": [
+        "chat",
+        "tool_calling",
+        "vision"
+      ],
+      "region": "china",
+      "notes": "科大讯飞星火大模型官方 API。注册赠送免费调用额度。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407714+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": true,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "Xiaomi MiMo",
+      "slug": "xiaomi-mimo",
+      "tier": "trial_credit",
+      "website": "https://mimo.xiaomi.com",
+      "api_base": "https://api.xiaomimimo.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "mimo-1-7b",
+        "mimo-1-14b"
+      ],
+      "free_models": [
+        "mimo-1-7b",
+        "mimo-1-14b"
+      ],
+      "features": [
+        "chat",
+        "reasoning"
+      ],
+      "region": "china",
+      "notes": "小米 MiMo 推理模型官方 API。免费试用额度。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407718+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "PLaMo API (Preferred Networks)",
+      "slug": "plamo-api-preferred-networks",
+      "tier": "trial_credit",
+      "website": "https://preferred.ai",
+      "api_base": "https://api.platform.preferredai.jp/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "plamo-1.0-prime",
+        "plamo-1.0"
+      ],
+      "free_models": [
+        "plamo-1.0",
+        "plamo-1.0-prime"
+      ],
+      "features": [
+        "chat",
+        "japanese"
+      ],
+      "region": "asia",
+      "notes": "日本 Preferred Networks PLaMo 模型。擅长日文。免费试用额度。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407721+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Infomaniak AI Services",
+      "slug": "infomaniak-ai-services",
+      "tier": "trial_credit",
+      "website": "https://infomaniak.com",
+      "api_base": "https://api.infomaniak.com/2/ai/{product_id}/openai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "infomaniak-mixtral",
+        "infomaniak-llama"
+      ],
+      "free_models": [
+        "infomaniak-mixtral",
+        "infomaniak-llama"
+      ],
+      "features": [
+        "chat",
+        "eu_hosting",
+        "privacy"
+      ],
+      "region": "eu",
+      "notes": "瑞士 Infomaniak AI 服务。欧盟数据主权，隐私优先。免费层可用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407724+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "BytePlus ModelArk",
+      "slug": "byteplus-modelark",
+      "tier": "trial_credit",
+      "website": "https://byteplus.com",
+      "api_base": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "doubao-pro-32k",
+        "doubao-lite-32k",
+        "deepseek-r1",
+        "deepseek-v3"
+      ],
+      "free_models": [
+        "doubao-lite-32k",
+        "deepseek-r1",
+        "deepseek-v3"
+      ],
+      "features": [
+        "chat",
+        "reasoning",
+        "tool_calling"
+      ],
+      "region": "asia",
+      "notes": "字节跳动 BytePlus ModelArk。豆包模型 + DeepSeek。东南亚区域。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407727+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": true,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "Baseten",
+      "slug": "baseten",
+      "tier": "trial_credit",
+      "website": "https://baseten.co",
+      "api_base": "https://inference.baseten.co/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "llama-3.1-405b",
+        "llama-3.1-70b",
+        "mixtral-8x7b",
+        "qwen2.5-72b"
+      ],
+      "free_models": [
+        "llama-3.1-70b",
+        "mixtral-8x7b",
+        "qwen2.5-72b"
+      ],
+      "features": [
+        "chat",
+        "tool_calling",
+        "auto_scaling"
+      ],
+      "region": "global",
+      "notes": "Baseten 托管推理平台。免费层提供部分开源模型。自动扩缩容。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-08T08:51:59.407730+00:00",
+      "status": "unknown",
+      "context_window": 128000,
+      "max_output_tokens": 4096,
+      "function_calling": true,
+      "health_score": 50,
+      "models_count": 3
     }
   ]
 }
