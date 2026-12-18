@@ -1,49 +1,50 @@
 {
-  "version": "1.11.0.20261208",
-  "updated": "2026-12-08T08:51:59.407792+00:00",
+  "version": "1.12.0.20261218",
+  "updated": "2026-12-18T13:38:29.163791+00:00",
   "sources": [
-    "guihuashaoxiang/FreeLLM-API-KeyHub",
-    "nejib1/Free-LLM",
-    "aistudio.baidu.com",
-    "hetzner.com",
-    "dreamprompting.com",
-    "mixlayer.ai",
-    "nousresearch.com",
+    "cheahjs/free-llm-api-resources",
+    "longcat.chat",
+    "nscale.com",
     "opentyphoon.ai",
-    "freetheai.org",
+    "mnfst/awesome-free-llm-apis",
+    "platform.sensenova.cn",
+    "aihorde.net",
+    "packet-ai-blog-2026-11",
     "freellmapi-link-2026-11",
     "apillmfree-com-2026-11",
-    "iteracompute.com",
-    "openrouter-api-2026-12",
-    "bazaarlink.ai",
-    "ling.tbox.cn",
-    "freellmapi-link-2026-12",
-    "cheahjs/free-llm-api-resources",
-    "hughpython/free-llm-api-cn",
-    "platform.sensenova.cn",
-    "nscale.com",
-    "packet-ai-blog-2026-11",
-    "training.xfyun.cn",
-    "aihorde.net",
-    "arli.ai",
-    "longcat.chat",
-    "awesome-free-llm-apis",
-    "dawn0731/cn-freellm",
-    "freeinference.org",
-    "open-free-llm-api/awesome-freellm-apis",
-    "mnfst/awesome-free-llm-apis",
-    "sea-lion.ai",
-    "gonka.ai",
-    "forge-priyo-com-2026-11",
-    "openrouter-daily-2026-10-24",
     "kilo.ai",
-    "aionlabs.ai",
-    "tashfeenahmed/freellmapi",
+    "freeinference.org",
+    "forge-priyo-com-2026-11",
     "api.airforce",
-    "vercel.com",
+    "open-free-llm-api/awesome-freellm-apis",
+    "dreamprompting.com",
+    "hetzner.com",
+    "mixlayer.ai",
+    "aionlabs.ai",
+    "openrouter-api-2026-12",
+    "freellmapi-link-2026-12",
     "volcengine.com",
+    "guihuashaoxiang/FreeLLM-API-KeyHub",
+    "gonka.ai",
+    "nousresearch.com",
+    "bazaarlink.ai",
+    "hughpython/free-llm-api-cn",
+    "training.xfyun.cn",
+    "openrouter-daily-2026-10-24",
+    "freetheai.org",
+    "aistudio.baidu.com",
+    "iteracompute.com",
+    "sea-lion.ai",
+    "nejib1/Free-LLM",
+    "dawn0731/cn-freellm",
+    "arli.ai",
+    "tashfeenahmed/freellmapi",
+    "freellmapi-link-2026-12-v2",
     "amd-radeon-cloud",
-    "requesty.ai"
+    "ling.tbox.cn",
+    "vercel.com",
+    "requesty.ai",
+    "awesome-free-llm-apis"
   ],
   "providers": [
     {
@@ -4286,6 +4287,670 @@
       "function_calling": true,
       "health_score": 50,
       "models_count": 3
+    },
+    {
+      "name": "Vaaya",
+      "slug": "vaaya",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "openai/gpt-oss-120b:free",
+        "deepseek/deepseek-v4-flash:free",
+        "google/gemma-4-26b-a4b-it:free",
+        "openai/gpt-oss-20b:free"
+      ],
+      "free_models": [
+        "openai/gpt-oss-120b:free",
+        "deepseek/deepseek-v4-flash:free",
+        "google/gemma-4-26b-a4b-it:free",
+        "openai/gpt-oss-20b:free"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-12-14T14:02:12.682555+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 4
+    },
+    {
+      "name": "CLōD",
+      "slug": "clōd",
+      "tier": "trial_credit",
+      "website": "",
+      "api_base": "",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "clod/gemma-4-31b-it",
+        "clod/qwen3p5-9b",
+        "clod/trinity-mini"
+      ],
+      "free_models": [
+        "clod/gemma-4-31b-it",
+        "clod/qwen3p5-9b",
+        "clod/trinity-mini"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "",
+      "source": "awesome-free-llm-apis",
+      "last_probed": "2026-12-18T13:36:54.760304+00:00",
+      "status": "unknown",
+      "context_window": 4096,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 3
+    },
+    {
+      "name": "Anthropic API",
+      "slug": "anthropic-api",
+      "tier": "trial_credit",
+      "website": "https:/.anthropic.com/",
+      "api_base": "https://api.anthropic.com/v1/",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "claude-3-5-haiku-20241022",
+        "claude-3-haiku-20240307"
+      ],
+      "free_models": [
+        "claude-3-5-haiku-20241022",
+        "claude-3-haiku-20240307"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Anthropic 官方 API。Claude 3.5 Haiku 等。免费试用额度，需信用卡验证。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163560+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Inception (Mercury)",
+      "slug": "inception-mercury",
+      "tier": "trial_credit",
+      "website": "https:/.inceptionlabs.ai",
+      "api_base": "https://api.inceptionlabs.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "mercury-coder-small",
+        "mercury-chat-small"
+      ],
+      "free_models": [
+        "mercury-coder-small",
+        "mercury-chat-small"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Inception Labs Mercury 模型。免费试用额度。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163588+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "River AI",
+      "slug": "river-ai-river-inference",
+      "tier": "trial_credit",
+      "website": "https:/.river.ai",
+      "api_base": "https://api.river.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "river-chat",
+        "river-coder"
+      ],
+      "free_models": [
+        "river-chat",
+        "river-coder"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "River Inference 免费层。OpenAI 兼容。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163601+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Tencent EdgeOne",
+      "slug": "tencent-edgeone-makers-models",
+      "tier": "trial_credit",
+      "website": "https://ai-gateway.edgeone.link",
+      "api_base": "https://ai-gateway.edgeone.link/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "edgeone-llm",
+        "deepseek-r1"
+      ],
+      "free_models": [
+        "edgeone-llm",
+        "deepseek-r1"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "china",
+      "notes": "腾讯 EdgeOne AI 网关。免费额度。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163610+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Tencent Cloud TokenHub",
+      "slug": "tencent-cloud-tokenhub",
+      "tier": "trial_credit",
+      "website": "https://tokenhub-intl.tencentcloudmaas.com",
+      "api_base": "https://tokenhub-intl.tencentcloudmaas.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "hunyuan-lite",
+        "hunyuan-standard"
+      ],
+      "free_models": [
+        "hunyuan-lite",
+        "hunyuan-standard"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "china",
+      "notes": "腾讯云 TokenHub。混元模型免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163620+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "ngrok.ai AI Gateway",
+      "slug": "ngrok-ai-ai-gateway",
+      "tier": "trial_credit",
+      "website": "https://gateway.ngrok.ai",
+      "api_base": "https://gateway.ngrok.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "ngrok AI 网关。免费层可用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163628+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Lightning AI",
+      "slug": "lightning-ai-model-apis",
+      "tier": "trial_credit",
+      "website": "https://lightning.ai",
+      "api_base": "https://lightning.ai/api/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "lit-llama",
+        "lit-gpt"
+      ],
+      "free_models": [
+        "lit-llama",
+        "lit-gpt"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Lightning AI 模型 API。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163637+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "LLMCloud",
+      "slug": "llmcloud",
+      "tier": "trial_credit",
+      "website": "https:/.llmcloud.ai",
+      "api_base": "https://api.llmcloud.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "LLMCloud 聚合网关。免费层。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163645+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Maritaca AI",
+      "slug": "maritaca-ai",
+      "tier": "trial_credit",
+      "website": "https://chat.maritaca.ai",
+      "api_base": "https://chat.maritaca.ai/api",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "sabia-3",
+        "sabia-2"
+      ],
+      "free_models": [
+        "sabia-3",
+        "sabia-2"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "china",
+      "notes": "巴西 Maritaca AI。葡语优化。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163653+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "EXAONE API",
+      "slug": "exaone-api-platform-lg-k-exaone-2-5",
+      "tier": "trial_credit",
+      "website": "https:/.exaone.ai",
+      "api_base": "https://api.exaone.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "exaone-2.5-7b",
+        "exaone-2.5-13b"
+      ],
+      "free_models": [
+        "exaone-2.5-7b",
+        "exaone-2.5-13b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "china",
+      "notes": "LG EXAONE 2.5 模型。韩语强。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163661+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Zro (MoonMath)",
+      "slug": "zro-moonmath",
+      "tier": "trial_credit",
+      "website": "https://zro.moonmath.ai",
+      "api_base": "https://zro.moonmath.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "zro-7b",
+        "zro-14b"
+      ],
+      "free_models": [
+        "zro-7b",
+        "zro-14b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "china",
+      "notes": "MoonMath Zro 推理模型。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163669+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Braintrust",
+      "slug": "braintrust",
+      "tier": "trial_credit",
+      "website": "https:/.braintrust.dev/proxy",
+      "api_base": "https://api.braintrust.dev/v1/proxy",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "auto"
+      ],
+      "free_models": [
+        "auto"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Braintrust 代理网关。免费层。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163677+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Kado",
+      "slug": "kado",
+      "tier": "trial_credit",
+      "website": "https:/.kado.so",
+      "api_base": "https://api.kado.so/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "kado-7b",
+        "kado-14b"
+      ],
+      "free_models": [
+        "kado-7b",
+        "kado-14b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Kado 模型 API。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163684+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "SubQ Savant",
+      "slug": "subq-savant",
+      "tier": "trial_credit",
+      "website": "https:/.subq.ai",
+      "api_base": "https://api.subq.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "subq-savant-7b"
+      ],
+      "free_models": [
+        "subq-savant-7b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "SubQ Savant 推理模型。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163692+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Fortytwo",
+      "slug": "fortytwo",
+      "tier": "trial_credit",
+      "website": "https:/.fortytwo.network",
+      "api_base": "https://api.fortytwo.network/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "fortytwo-7b",
+        "fortytwo-14b"
+      ],
+      "free_models": [
+        "fortytwo-7b",
+        "fortytwo-14b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Fortytwo 网络模型。免费层。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163701+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Malibu",
+      "slug": "malibu",
+      "tier": "permanent_free",
+      "website": "https:/.malibu.tech",
+      "api_base": "https://api.malibu.tech/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "malibu-7b",
+        "malibu-14b"
+      ],
+      "free_models": [
+        "malibu-7b",
+        "malibu-14b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Malibu Tech。1M tokens/天永久免费。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163708+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 2
+    },
+    {
+      "name": "Kitani",
+      "slug": "kitani",
+      "tier": "trial_credit",
+      "website": "https:/.kitani.ai",
+      "api_base": "https://api.kitani.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "kitani-7b"
+      ],
+      "free_models": [
+        "kitani-7b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Kitani 模型。免费试用。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163716+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "Inferway",
+      "slug": "inferway",
+      "tier": "trial_credit",
+      "website": "https:/.inferway.ai",
+      "api_base": "https://api.inferway.ai/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "inferway-7b"
+      ],
+      "free_models": [
+        "inferway-7b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "Inferway 推理服务。免费层。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163724+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
+    },
+    {
+      "name": "AetherComputee",
+      "slug": "aethercomputee",
+      "tier": "trial_credit",
+      "website": "https:/.aethercomputee.com",
+      "api_base": "https://api.aethercomputee.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": true,
+      "rate_limit": {},
+      "models": [
+        "aether-7b"
+      ],
+      "free_models": [
+        "aether-7b"
+      ],
+      "features": [
+        "chat"
+      ],
+      "region": "global",
+      "notes": "AetherComputee。5M tokens/天。",
+      "source": "freellmapi-link-2026-12",
+      "last_probed": "2026-12-18T13:38:29.163732+00:00",
+      "status": "unknown",
+      "context_window": 32768,
+      "max_output_tokens": 4096,
+      "function_calling": false,
+      "health_score": 50,
+      "models_count": 1
     }
   ]
 }
