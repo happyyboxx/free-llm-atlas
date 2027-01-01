@@ -131,6 +131,37 @@
       "models_count": 14
     },
     {
+      "name": "BuildItOmi",
+      "slug": "builditomi",
+      "tier": "trial_credit",
+      "website": "https://arka.builditomi.com",
+      "api_base": "https://api.builditomi.com/v1",
+      "models_endpoint": "/models",
+      "requires_key": true,
+      "requires_card": false,
+      "rate_limit": {},
+      "models": [
+        "arka-1.3-max"
+      ],
+      "free_models": [
+        "arka-1.3-max"
+      ],
+      "features": [
+        "chat",
+        "vision",
+        "function_calling"
+      ],
+      "region": "global",
+      "notes": "10M free tokens once per account, no card. Arka 1.3 Max reads text, images and audio.",
+      "source": "https://arka.builditomi.com/docs",
+      "last_probed": "2027-01-01T05:13:46Z",
+      "status": "active",
+      "context_window": 262144,
+      "max_output_tokens": 65536,
+      "function_calling": true,
+      "models_count": 1
+    },
+    {
       "name": "Cerebras",
       "slug": "cerebras",
       "tier": "permanent_free",
